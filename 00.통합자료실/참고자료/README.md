@@ -4,8 +4,8 @@
 | --- | --- |
 | 노트북 | 디지털 전자책과 AI 동화책 제작 기술 |
 | 노트북 ID | e48dd834-14a0-42fa-81b7-c31144a24552 |
-| 동기화일 | 2026-12-10 |
-| 소스 수 | 13건 |
+| 동기화일 | 2026-12-11 (증분: NLM-14~20 전래동화·어린이 전자책) |
+| 소스 수 | 20건 (노트북 전체 24건 중) |
 
 ## 소스 목록
 
@@ -24,6 +24,13 @@
 | NLM-11 | [NLM-11_AI_오디오북_Supertone.md](NLM-11_AI_오디오북_Supertone.md) | 내 아이를 위한 AI 오디오북 만들기 / Supertone - Antinode Audio | antinodeaudio.com | web_page |
 | NLM-12 | [NLM-12_AI_Stories_arXiv.md](NLM-12_AI_Stories_arXiv.md) | AI Stories: An Interactive Narrative System for Children - arXiv | arxiv.org | pdf |
 | NLM-13 | [NLM-13_Kahaani_arXiv.md](NLM-13_Kahaani_arXiv.md) | Kahaani: A Multimodal Co-Creative Storytelling System - arXiv | arxiv.org | pdf |
+| NLM-14 | [NLM-14_예스24_1-2학년_전래동화_베스트.md](NLM-14_예스24_1-2학년_전래동화_베스트.md) | 1-2학년 전래동화 종합 베스트 - 예스24 | www.yes24.com | web_page |
+| NLM-15 | [NLM-15_예스24_전래동화.md](NLM-15_예스24_전래동화.md) | 전래동화 - 예스24 | www.yes24.com | web_page |
+| NLM-16 | [NLM-16_교보_eBook_어린이전래동화.md](NLM-16_교보_eBook_어린이전래동화.md) | eBook-어린이전래동화 / 교보eBook | ebook.kyobobook.co.kr | web_page |
+| NLM-17 | [NLM-17_리디_어린이_무료전자책.md](NLM-17_리디_어린이_무료전자책.md) | 어린이 무료 - 전자책 - 리디 | ridibooks.com | web_page |
+| NLM-18 | [NLM-18_경기도서관_우리전래동화13편.md](NLM-18_경기도서관_우리전래동화13편.md) | 우리 전래동화 13편 - 경기도서관 전자책서비스 | ebook.library.kr | web_page |
+| NLM-19 | [NLM-19_희망도서관_전래동화PDF.md](NLM-19_희망도서관_전래동화PDF.md) | 전래동화 PDF 무료 읽기 / 희망도서관 | www.hopeslibrary.org | web_page |
+| NLM-20 | [NLM-20_국회도서관_어린이전자책.md](NLM-20_국회도서관_어린이전자책.md) | 어린이에게 유익한 전자책 - 국회부산도서관 어린이 | kids.nanet.go.kr | web_page |
 
 ## 참고사항
 
@@ -32,3 +39,7 @@
 - NLM-04~11(web_page), NLM-12~13(pdf): NotebookLM이 추출한 원문 텍스트를 그대로 저장함(PDF도 placeholder가 아니라 본문 텍스트 포함)
 - 웹 페이지 원문에는 사이트 메뉴, 링크 등 본문 외 텍스트가 섞여 있을 수 있음
 - NLM-07: 원본에 사이트 메뉴가 약 1.7만 줄 있어 보도자료 본문만 남김
+- NLM-14~20(2026-12-11 증분): 어린이 전래동화·어린이 전자책 관련 소스만 수집함. 웹 원문이라 사이트 메뉴·상품 목록 텍스트가 많이 섞여 있음
+- NLM-18: 본문 앞부분에 사이트 대기열 안내 문구가 있으나, 뒤쪽에 도서 소개·목차가 포함되어 있음
+- NLM-20: NotebookLM 추출 본문이 비어 있어 원본 URL을 직접 수집해 정리함
+- 미수집(전래동화 무관): 앱북 위키백과, Digital interventions and habit formation(arXiv), Exploring Parent's Needs for Children-Centered AI(arXiv), 중복 등록된 착수보고서.md 1건
