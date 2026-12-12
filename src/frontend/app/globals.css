@@ -49,3 +49,5 @@ a.logo { color:#263f6b; } .admin-sidebar a.logo { color:#fff; } a.sidebar-item {
 .admin-episode-table>a { display:flex; align-items:center; gap:15px; padding:16px 5px; border-bottom:1px solid #eeeae3; font-size:12px; }
 .admin-episode-table>a>span:first-child { color:#aaa; } .admin-episode-table>a strong { flex:1; }
 .cart-page { max-width:560px; margin:0 auto; } .cart-page .cart-modal { width:100%; box-shadow:none; border:1px solid #e9e6df; }
+
+.primary-button:disabled, .outline-button:disabled { opacity:.55; cursor:not-allowed; }
